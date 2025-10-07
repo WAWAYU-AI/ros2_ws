@@ -1,0 +1,2 @@
+# cmake/hik_sdk_path.cmake.in
+set(ENV{LD_LIBRARY_PATH} "$ENV{LD_LIBRARY_PATH};@HIK_SDK_LIB_DIR@")
