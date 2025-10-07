@@ -135,10 +135,4 @@ ros2 param set /hik_camera_node exposure_time 10000.0
 | pixel_format  | BayerRG8 | 图像像素格式                       |
 | gain          | 5.0      | 相机增益                         |
 
----
-
-## License
-
-本项目使用 MIT License
-版权所有 © 2025 wawayu
-
+--
